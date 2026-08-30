@@ -2,7 +2,7 @@
 
 ## 📌 Project Overview
 
-This project presents an end-to-end analysis of customer shopping behavior using Python, PostgreSQL, SQL, and Power BI.
+This project presents an end-to-end analysis of customer shopping behavior using Python, Pandas, PostgreSQL, SQL, and Power BI.
 
 The objective is to transform raw customer transaction data into actionable insights related to customer spending, purchasing patterns, discounts, subscriptions, product performance, and customer segmentation.
 
@@ -21,13 +21,13 @@ The objective is to transform raw customer transaction data into actionable insi
 |------|---------|
 | Python | Data preparation and analysis |
 | Pandas | Data cleaning and transformation |
-| PostgreSQL | Data storage |
-| SQL | Business analysis and segmentation |
-| Power BI | Interactive visualization and reporting |
+| PostgreSQL | Data storage and querying |
+| SQL | Business analysis and customer segmentation |
+| Power BI | Interactive visualization and dashboarding |
 
 ## 🔄 Project Workflow
 
-**Data → Python/Pandas → PostgreSQL → SQL Analysis → Power BI → Insights**
+**Raw Data → Python/Pandas → PostgreSQL → SQL Analysis → Power BI → Business Insights**
 
 ### 1. Data Preparation
 
@@ -43,7 +43,7 @@ Key steps included:
 
 ### 2. SQL Analysis
 
-The cleaned dataset was loaded into PostgreSQL and analyzed using SQL.
+The prepared dataset was loaded into PostgreSQL and analyzed using SQL.
 
 The analysis covered:
 
@@ -58,7 +58,7 @@ The analysis covered:
 
 ### 3. Power BI Dashboard
 
-An interactive Power BI dashboard was developed to communicate the analysis through:
+An interactive Power BI dashboard was developed to communicate key findings through:
 
 - KPI cards
 - Revenue and sales analysis
@@ -69,7 +69,38 @@ An interactive Power BI dashboard was developed to communicate the analysis thro
 
 ## 📊 Key Metrics
 
-- **3,900** Transactions
+- **3,900** Customers
 - **$59.76** Average Purchase Amount
 - **3.75** Average Review Rating
-- **27%** Subscribers
+- **27%** Subscription Rate
+
+## 📁 Project Files
+
+| File | Description |
+|------|-------------|
+| `customer_shopping_behavior.csv` | Customer shopping dataset |
+| `customer_shopping_behavior.ipynb` | Python and Pandas analysis |
+| `customer_analysis.sql` | PostgreSQL/SQL analysis queries |
+| `Customer_Behavior_Dashboard.pbix` | Power BI dashboard |
+| `Customer_Shopping_Behavior_Analysis_Report.pdf` | Project report |
+
+## 📈 Dashboard
+
+The Power BI dashboard provides an interactive view of customer behavior, sales performance, subscription status, product categories, and demographic trends.
+
+## 💡 Key Analysis Areas
+
+- Customer spending behavior
+- Subscription and repeat-purchase patterns
+- Discount effectiveness
+- Product and category performance
+- Age-group revenue contribution
+- Customer segmentation
+- Shipping preferences
+- Customer review patterns
+
+## 👤 Author
+
+**Soupatri Maitra**
+
+GitHub: [SOUPATRI6](https://github.com/SOUPATRI6)
